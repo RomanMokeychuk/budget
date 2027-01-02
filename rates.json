@@ -1,0 +1,20 @@
+{
+ "city": "Одеса",
+ "source": "kurs.com.ua",
+ "updated": "2027-01-02T08:33+02:00",
+ "usd": {
+  "buy": 45.2,
+  "sell": 45.6,
+  "best_buy": 45.4,
+  "best_sell": 45.6,
+  "count": 15,
+  "optimal": {
+   "buy": 45.521,
+   "sell": 45.675
+  }
+ },
+ "banks": {
+  "buy": 45.083,
+  "sell": 45.695
+ }
+}
